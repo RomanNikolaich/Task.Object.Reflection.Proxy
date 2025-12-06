@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<coverage generated="1765030177535" clover="3.2.0">
+  <project timestamp="1765030177535" name="All files">
+    <metrics statements="12" coveredstatements="11" conditionals="3" coveredconditionals="2" methods="3" coveredmethods="3" elements="18" coveredelements="16" complexity="0" loc="12" ncloc="12" packages="1" files="1" classes="1"/>
+    <file name="index.js" path="D:\Документы\Python\Вебинары\21 JavaScript углубленный курс веб-разработки\Задания\Object.Reflection.Proxy\src\index.js">
+      <metrics statements="12" coveredstatements="11" conditionals="3" coveredconditionals="2" methods="3" coveredmethods="3"/>
+      <line num="3" count="2" type="stmt"/>
+      <line num="5" count="2" type="stmt"/>
+      <line num="6" count="4" type="cond" truecount="1" falsecount="1"/>
+      <line num="7" count="0" type="stmt"/>
+      <line num="11" count="2" type="stmt"/>
+      <line num="12" count="2" type="stmt"/>
+      <line num="13" count="7" type="stmt"/>
+      <line num="16" count="2" type="stmt"/>
+      <line num="17" count="2" type="stmt"/>
+      <line num="18" count="7" type="stmt"/>
+      <line num="21" count="2" type="stmt"/>
+      <line num="25" count="2" type="cond" truecount="1" falsecount="0"/>
+    </file>
+  </project>
+</coverage>
